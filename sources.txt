@@ -1,0 +1,17 @@
+# 上游直播源地址：一行一个，# 开头为注释。
+# 想加新的上游源，在下面另起一行粘贴地址即可（支持 m3u / txt 播放列表）。
+# 不想用某个源，在它前面加 # 注释掉。
+https://66-b41.pages.dev/live.m3u
+https://wget.la/https://github.com/yanghanhanyingshi/JYYS/blob/main/live.txt
+https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt
+https://iptv.445569.xyz/live.m3u
+http://wangziduoqing.com/yuan/zb.txt
+https://gh-proxy.org/https://github.com/yanghanhanyingshi/JYYS/blob/main/live_sources.m3u
+https://raw.githubusercontent.com/wymstar/ttv/refs/heads/main/live.txt
+# 下面这个源 2026-12-17 实测返回 503，先注释掉，恢复了再启用
+# http://210.245.166.84:1299/live/live.txt
+https://g.blfrp.cn/https://raw.githubusercontent.com/cyh92/live/refs/heads/main/source/migu.m3u
+# CCSH/IPTV：每日自动更新，含地方台；others 是其未收入频道全集，
+# 能补老故事/中学生/岭南戏曲/省级教育等小众频道（2026-12-17 加入）
+https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live.txt
+https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/others.txt

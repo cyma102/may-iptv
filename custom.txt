@@ -1,0 +1,5 @@
+# 自己固定的频道：一行一个，格式「频道名,播放地址」，# 开头为注释。
+# 这里的频道会进「我的频道」组，同样测活后进 live.txt / live.m3u。
+# 同一个频道可以写多行（多条备用线路），例如：
+# 广东珠江,https://example.com/zhujiang.m3u8
+# 广东珠江,https://example.com/zhujiang-backup.m3u8
