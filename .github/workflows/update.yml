@@ -1,0 +1,55 @@
+name: May直播源自动更新
+
+# 给 Actions Bot 写入仓库的权限，否则提交生成文件会失败
+permissions:
+  contents: write
+
+# 触发：每 6 小时定时 + 手动运行 + 改配置推送后立即更新
+# （Actions Bot 自己提交的生成文件不会再次触发，不会循环）
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'live.txt'
+      - 'result.txt'
+      - 'live.m3u'
+
+# 同一时间只跑一个更新任务，避免重叠运行互相覆盖
+concurrency:
+  group: update-live
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Shanghai
+    steps:
+      - name: 拉取仓库代码
+        uses: actions/checkout@v4
+
+      - name: 配置 Python 环境
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 安装依赖
+        run: pip install -r requirements.txt
+
+      - name: 执行采集整理脚本
+        run: python main.py
+
+      - name: 提交更新文件回仓库
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add live.txt result.txt live.m3u
+          if git diff --cached --quiet; then
+            echo "无变更，无需提交"
+          else
+            git commit -m "自动更新直播源"
+            git push
+          fi
