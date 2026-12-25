@@ -210,6 +210,35 @@ class ImproveTest(unittest.TestCase):
         hunan = dict(collected[0][1])["湖南卫视"]
         self.assertEqual(len(hunan), iptv.MAX_LINES_PER_CHANNEL)
 
+    def test_custom_groups_preserved_and_renamed_on_collision(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "custom.txt"
+            path.write_text(
+                "# 注释\n"
+                "散台,http://example.com/san.m3u8\n"
+                "央视卫视,#genre#\n"
+                "CCTV-1综合,http://example.com/c1.m3u8\n"
+                "央广广播,#genre#\n"
+                "环球资讯广播,http://example.com/radio.m3u8\n",
+                encoding="utf-8")
+            custom = iptv.load_custom(path)
+        self.assertEqual(custom, [
+            ("我的频道", "散台", "http://example.com/san.m3u8"),
+            ("央视卫视", "CCTV-1综合", "http://example.com/c1.m3u8"),
+            ("央广广播", "环球资讯广播", "http://example.com/radio.m3u8"),
+        ])
+        collected = dict(iptv.collect_channels([], make_groups(), custom))
+        # 与配置组重名 -> 加后缀；新组原名；无分组行 -> 我的频道
+        self.assertEqual(
+            dict(collected["央视卫视·自定义"])["CCTV1综合"],
+            ["http://example.com/c1.m3u8"])
+        self.assertEqual(
+            dict(collected["央广广播"])["环球资讯广播"],
+            ["http://example.com/radio.m3u8"])
+        self.assertEqual(
+            dict(collected["我的频道"])["散台"],
+            ["http://example.com/san.m3u8"])
+
     def test_fetch_utf8_not_mojibake(self):
         resp = MagicMock()
         resp.content = "东南卫视,http://example.com/dn.m3u8\n".encode("utf-8")
