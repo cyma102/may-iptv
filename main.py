@@ -121,20 +121,29 @@ def load_channels_config(path):
 
 
 def load_custom(path):
-    """custom.txt：一行「频道名,播放地址」，# 开头为注释。返回 [(name, url)]。"""
+    """custom.txt：一行「频道名,播放地址」，# 开头为注释。
+
+    支持分组行「组名,#genre#」：其后的频道进该组，直到下一个分组行；
+    第一个分组行之前的频道进「我的频道」组。
+    返回 [(group, name, url)]。
+    """
     path = Path(path)
     if not path.exists():
         return []
     items = []
+    group = CUSTOM_GROUP
     for line in path.read_text(encoding="utf-8").splitlines():
         line = line.strip()
         if not line or line.startswith("#"):
+            continue
+        if line.endswith(",#genre#"):
+            group = line[: -len(",#genre#")].strip() or CUSTOM_GROUP
             continue
         if "," in line:
             name, url = line.split(",", 1)
             name, url = name.strip(), url.strip()
             if name and url.startswith(("http://", "https://")):
-                items.append((name, clean_url(url)))
+                items.append((group, name, clean_url(url)))
     return items
 
 
@@ -285,7 +294,9 @@ def _match_channel(raw_name, groups):
 def collect_channels(raw_channels, groups, custom_channels=()):
     """归类并去重，返回 [(组名, [(频道名, [地址...]), ...]), ...]（保持配置顺序）。
 
-    custom_channels（custom.txt）一律进「我的频道」组。
+    custom_channels（custom.txt）条目为 (组名, 频道名, 地址)，
+    旧式 (频道名, 地址) 进「我的频道」组。自定义组名与配置组重名时
+    自动加「·自定义」后缀区分，自定义组排在配置组之后（按出现顺序）。
     """
     # group_name -> {channel_name: [urls]}，dict 保序
     collected = {}
@@ -293,9 +304,10 @@ def collect_channels(raw_channels, groups, custom_channels=()):
         collected[group["name"]] = {ch["name"]: [] for ch in group["channels"]}
     if CUSTOM_GROUP not in collected:
         collected[CUSTOM_GROUP] = {}
+    config_group_names = {group["name"] for group in groups}
 
     def put(group_name, channel_name, url):
-        urls = collected[group_name].setdefault(channel_name, [])
+        urls = collected.setdefault(group_name, {}).setdefault(channel_name, [])
         if url not in urls and len(urls) < MAX_LINES_PER_CHANNEL:
             urls.append(url)
 
@@ -304,9 +316,15 @@ def collect_channels(raw_channels, groups, custom_channels=()):
         if matched:
             put(matched[0], matched[1], url)
 
-    for raw_name, url in custom_channels:
+    for item in custom_channels:
+        if len(item) == 3:
+            group_name, raw_name, url = item
+        else:
+            group_name, (raw_name, url) = CUSTOM_GROUP, item
+        if group_name in config_group_names and group_name != CUSTOM_GROUP:
+            group_name = f"{group_name}·自定义"
         display = normalize_cctv(raw_name) or raw_name
-        put(CUSTOM_GROUP, display, url)
+        put(group_name, display, url)
 
     return [
         (group_name, list(channels.items()))
