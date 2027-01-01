@@ -12,8 +12,6 @@ https://my9.ltd/tv/migu/?pid=608807420
 #EXTINF:-1 group-title="央视卫视",CCTV1综合
 http://38.75.136.137:98/gslb/dsdqpub/cctv1hd.m3u8?auth=testpub
 #EXTINF:-1 group-title="央视卫视",CCTV1综合
-http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="央视卫视",CCTV1综合
 http://38.75.136.137:98/gslb/dsdqca/cctv1hd.m3u8?auth=test20251009
 #EXTINF:-1 group-title="央视卫视",CCTV1综合
 http://120.76.248.139/live/bfgd/4200000484.m3u8
@@ -26,13 +24,15 @@ http://120.76.248.139/live/bfgd/4200000201.m3u8
 #EXTINF:-1 group-title="央视卫视",CCTV1综合
 http://107.150.60.122/live/cctv1hd.m3u8
 #EXTINF:-1 group-title="央视卫视",CCTV1综合
-http://192.151.150.154/live/cctv1hd.m3u8
-#EXTINF:-1 group-title="央视卫视",CCTV1综合
 http://198.204.228.26/live/cctv1hd.m3u8
 #EXTINF:-1 group-title="央视卫视",CCTV1综合
 http://173.208.212.130:8181/720p/cctv1.m3u8
 #EXTINF:-1 group-title="央视卫视",CCTV1综合
 http://173.208.212.130:8181/1080p/cctv1.m3u8
+#EXTINF:-1 group-title="央视卫视",CCTV1综合
+http://sagrad.org:8181/3m1080p/cctv1.m3u8
+#EXTINF:-1 group-title="央视卫视",CCTV1综合
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
 #EXTINF:-1 group-title="央视卫视",CCTV2财经
 http://xch819.cn:7788/631780532
 #EXTINF:-1 group-title="央视卫视",CCTV2财经
@@ -107,8 +107,16 @@ http://xch819.cn:7788/608807416
 http://175.24.134.198:1234/631780421
 #EXTINF:-1 group-title="央视卫视",CCTV4中文国际
 http://175.24.134.198:1234/608807419
+#EXTINF:-1 group-title="央视卫视",CCTV4中文国际
+http://175.24.134.198:1234/608807416
+#EXTINF:-1 group-title="央视卫视",CCTV4中文国际
+https://my9.ltd/tv/migu/?pid=631780421
+#EXTINF:-1 group-title="央视卫视",CCTV4中文国际
+https://my9.ltd/tv/migu/?pid=608807419
 #EXTINF:-1 group-title="央视卫视",CCTV5体育
 http://xch819.cn:7788/641886683
+#EXTINF:-1 group-title="央视卫视",CCTV5体育
+http://mg.cttv.vip/641886683
 #EXTINF:-1 group-title="央视卫视",CCTV5体育
 http://175.24.134.198:1234/641886683
 #EXTINF:-1 group-title="央视卫视",CCTV5体育
@@ -117,8 +125,6 @@ https://my9.ltd/tv/migu/?pid=641886683
 http://38.75.136.137:98/gslb/dsdqpub/cctv5hd.m3u8?auth=testpub
 #EXTINF:-1 group-title="央视卫视",CCTV5体育
 http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
-#EXTINF:-1 group-title="央视卫视",CCTV5体育
-http://38.75.136.137:98/gslb/dsdqbv/cctv5hd.m3u8?auth=test20251009
 #EXTINF:-1 group-title="央视卫视",CCTV5体育
 http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009
 #EXTINF:-1 group-title="央视卫视",CCTV5体育
@@ -144,6 +150,8 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
 #EXTINF:-1 group-title="央视卫视",CCTV5+体育赛事
 http://xch819.cn:7788/641886773
 #EXTINF:-1 group-title="央视卫视",CCTV5+体育赛事
+http://mg.cttv.vip/641886773
+#EXTINF:-1 group-title="央视卫视",CCTV5+体育赛事
 http://175.24.134.198:1234/641886773
 #EXTINF:-1 group-title="央视卫视",CCTV5+体育赛事
 https://my9.ltd/tv/migu/?pid=641886773
@@ -157,12 +165,18 @@ http://120.76.248.139/live/bfgd/4200000246.m3u8
 http://107.150.60.122/live/cctv5p.m3u8
 #EXTINF:-1 group-title="央视卫视",CCTV5+体育赛事
 http://192.151.150.154/live/cctv5p.m3u8
+#EXTINF:-1 group-title="央视卫视",CCTV5+体育赛事
+http://173.208.212.130:8181/720p/cctv5p.m3u8
+#EXTINF:-1 group-title="央视卫视",CCTV5+体育赛事
+http://173.208.212.130:8181/1080p/cctv5p.m3u8
 #EXTINF:-1 group-title="央视卫视",CCTV6电影
 http://xch819.cn:7788/624878396
 #EXTINF:-1 group-title="央视卫视",CCTV6电影
 http://175.24.134.198:1234/624878396
 #EXTINF:-1 group-title="央视卫视",CCTV6电影
-http://38.75.136.137:98/gslb/dsdqbv/cctv6hd.m3u8?auth=test20251009
+https://my9.ltd/tv/migu/?pid=624878396
+#EXTINF:-1 group-title="央视卫视",CCTV6电影
+http://38.75.136.137:98/gslb/dsdqpub/cctv6hd.m3u8?auth=testpub
 #EXTINF:-1 group-title="央视卫视",CCTV6电影
 http://38.75.136.137:98/gslb/dsdqca/cctv6hd.m3u8?auth=test20251009
 #EXTINF:-1 group-title="央视卫视",CCTV6电影
@@ -171,8 +185,6 @@ http://38.75.136.137:98/gslb/dsdqca/hinwshd.m3u8?auth=test20251009
 http://120.76.248.139/live/bfgd/4200000065.m3u8
 #EXTINF:-1 group-title="央视卫视",CCTV6电影
 http://107.150.60.122/live/cctv6hd.m3u8
-#EXTINF:-1 group-title="央视卫视",CCTV6电影
-http://192.151.150.154/live/cctv6hd.m3u8
 #EXTINF:-1 group-title="央视卫视",CCTV6电影
 http://198.204.228.26/live/cctv6hd.m3u8
 #EXTINF:-1 group-title="央视卫视",CCTV6电影
@@ -202,8 +214,6 @@ http://120.76.248.139/live/bfgd/4200000127.m3u8
 #EXTINF:-1 group-title="央视卫视",CCTV7国防军事
 http://107.150.60.122/live/cctv7hd.m3u8
 #EXTINF:-1 group-title="央视卫视",CCTV7国防军事
-http://192.151.150.154/live/cctv7hd.m3u8
-#EXTINF:-1 group-title="央视卫视",CCTV7国防军事
 http://198.204.228.26/live/cctv7hd.m3u8
 #EXTINF:-1 group-title="央视卫视",CCTV7国防军事
 http://173.208.212.130:8181/720p/cctv7.m3u8
@@ -220,9 +230,9 @@ http://175.24.134.198:1234/624878356
 #EXTINF:-1 group-title="央视卫视",CCTV8电视剧
 https://my9.ltd/tv/migu/?pid=624878356
 #EXTINF:-1 group-title="央视卫视",CCTV8电视剧
-http://38.75.136.137:98/gslb/dsdqpub/cctv8k.m3u8?auth=testpub
+http://38.75.136.137:98/gslb/dsdqpub/cctv8hd.m3u8?auth=testpub
 #EXTINF:-1 group-title="央视卫视",CCTV8电视剧
-http://38.75.136.137:98/gslb/dsdqbv/cctv8hd.m3u8?auth=test20251009
+http://38.75.136.137:98/gslb/dsdqpub/cctv8k.m3u8?auth=testpub
 #EXTINF:-1 group-title="央视卫视",CCTV8电视剧
 http://38.75.136.137:98/gslb/dsdqca/cctv8hd.m3u8?auth=test20251009
 #EXTINF:-1 group-title="央视卫视",CCTV8电视剧
@@ -234,8 +244,6 @@ http://107.150.60.122/live/cctv8hd.m3u8
 #EXTINF:-1 group-title="央视卫视",CCTV8电视剧
 http://107.150.60.122/live/cctv8k.m3u8
 #EXTINF:-1 group-title="央视卫视",CCTV8电视剧
-http://192.151.150.154/live/cctv8hd.m3u8
-#EXTINF:-1 group-title="央视卫视",CCTV8电视剧
 http://192.151.150.154/live/cctv8k.m3u8
 #EXTINF:-1 group-title="央视卫视",CCTV8电视剧
 http://198.204.228.26/live/cctv8hd.m3u8
@@ -243,6 +251,12 @@ http://198.204.228.26/live/cctv8hd.m3u8
 http://198.204.228.26/live/cctv8k.m3u8
 #EXTINF:-1 group-title="央视卫视",CCTV8电视剧
 http://173.208.212.130:8181/720p/cctv8.m3u8
+#EXTINF:-1 group-title="央视卫视",CCTV8电视剧
+http://173.208.212.130:8181/720p/cctv8k.m3u8
+#EXTINF:-1 group-title="央视卫视",CCTV8电视剧
+http://173.208.212.130:8181/1080p/cctv8.m3u8
+#EXTINF:-1 group-title="央视卫视",CCTV8电视剧
+http://sagrad.org:8181/3m1080p/cctv8.m3u8
 #EXTINF:-1 group-title="央视卫视",CCTV9纪录
 http://xch819.cn:7788/673168140
 #EXTINF:-1 group-title="央视卫视",CCTV9纪录
@@ -263,8 +277,6 @@ http://38.75.136.137:98/gslb/dsdqca/nmgwshd.m3u8?auth=test20251009
 http://120.76.248.139/live/bfgd/4200000128.m3u8
 #EXTINF:-1 group-title="央视卫视",CCTV9纪录
 http://107.150.60.122/live/cctv9hd.m3u8
-#EXTINF:-1 group-title="央视卫视",CCTV9纪录
-http://192.151.150.154/live/cctv9hd.m3u8
 #EXTINF:-1 group-title="央视卫视",CCTV9纪录
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
 #EXTINF:-1 group-title="央视卫视",CCTV10科教
@@ -287,8 +299,6 @@ http://38.75.136.137:98/gslb/dsdqca/nxwshd.m3u8?auth=test20251009
 http://120.76.248.139/live/bfgd/4200000129.m3u8
 #EXTINF:-1 group-title="央视卫视",CCTV10科教
 http://107.150.60.122/live/cctv10hd.m3u8
-#EXTINF:-1 group-title="央视卫视",CCTV10科教
-http://192.151.150.154/live/cctv10hd.m3u8
 #EXTINF:-1 group-title="央视卫视",CCTV10科教
 http://198.204.228.26/live/cctv10hd.m3u8
 #EXTINF:-1 group-title="央视卫视",CCTV10科教
@@ -364,8 +374,6 @@ https://my9.ltd/tv/migu/?pid=608807423
 #EXTINF:-1 group-title="央视卫视",CCTV13新闻
 http://38.75.136.137:98/gslb/dsdqpub/cctv13hd.m3u8?auth=testpub
 #EXTINF:-1 group-title="央视卫视",CCTV13新闻
-http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="央视卫视",CCTV13新闻
 http://38.75.136.137:98/gslb/dsdqca/cctv13hd.m3u8?auth=test20251009
 #EXTINF:-1 group-title="央视卫视",CCTV13新闻
 http://38.75.136.137:98/gslb/dsdqca/hubwshd.m3u8?auth=test20251009
@@ -376,9 +384,9 @@ http://120.76.248.139/live/bfgd/4200000067.m3u8
 #EXTINF:-1 group-title="央视卫视",CCTV13新闻
 http://107.150.60.122/live/cctv13hd.m3u8
 #EXTINF:-1 group-title="央视卫视",CCTV13新闻
-http://192.151.150.154/live/cctv13hd.m3u8
-#EXTINF:-1 group-title="央视卫视",CCTV13新闻
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
+#EXTINF:-1 group-title="央视卫视",CCTV14少儿
+http://38.75.136.137:98/gslb/dsdqpub/cctv14hd.m3u8?auth=testpub
 #EXTINF:-1 group-title="央视卫视",CCTV14少儿
 http://120.76.248.139/live/bfgd/4200000132.m3u8
 #EXTINF:-1 group-title="央视卫视",CCTV14少儿
@@ -516,9 +524,11 @@ http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub
 #EXTINF:-1 group-title="央视卫视",河北卫视
 http://120.76.248.139/live/bfgd/4200000108.m3u8
 #EXTINF:-1 group-title="央视卫视",河北卫视
+http://107.150.60.122/live/hewshd.m3u8
+#EXTINF:-1 group-title="央视卫视",河北卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8
 #EXTINF:-1 group-title="央视卫视",河北卫视
-http://107.150.60.122/live/hewshd.m3u8
+http://192.151.150.154/live/hewshd.m3u8
 #EXTINF:-1 group-title="央视卫视",山西卫视
 http://38.75.136.137:98/gslb/dsdqpub/sxwshd.m3u8?auth=testpub
 #EXTINF:-1 group-title="央视卫视",山西卫视
@@ -536,6 +546,8 @@ http://139.213.240.6:4203/rtp/239.0.2.33:5670
 #EXTINF:-1 group-title="央视卫视",山西卫视
 http://139.213.240.6:4203/rtp/239.0.2.57:5670
 #EXTINF:-1 group-title="央视卫视",山西卫视
+https://live.264788.xyz/channel/shanxiweishi?streamid=69e002ac7467d661ff7ad0671ed43f16&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 group-title="央视卫视",山西卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/SXWS/SXWS.m3u8
 #EXTINF:-1 group-title="央视卫视",内蒙古卫视
 http://38.75.136.137:98/gslb/dsdqpub/nmgws.m3u8?auth=testpub
@@ -551,6 +563,8 @@ http://sagrad.org:8181/3m1080p/nmgws.m3u8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NEIMENGGU/G_NEIMENGGU.m3u8
 #EXTINF:-1 group-title="央视卫视",内蒙古卫视
 http://139.213.240.6:4204/rtp/239.0.2.34:5670
+#EXTINF:-1 group-title="央视卫视",内蒙古卫视
+https://live.264788.xyz/channel/neimengguweishi?streamid=3e7340acf8869ac1c7dad1bb836dcd35&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 #EXTINF:-1 group-title="央视卫视",辽宁卫视
 http://xch819.cn:7788/630291707
 #EXTINF:-1 group-title="央视卫视",辽宁卫视
@@ -811,6 +825,8 @@ http://by4.nty.tv189.cn/live/tm-dxhbws-4000k.m3u8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8
 #EXTINF:-1 group-title="央视卫视",湖南卫视
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+#EXTINF:-1 group-title="央视卫视",湖南卫视
+http://38.75.136.137:98/gslb/dsdqpub/hnwshd.m3u8?auth=testpub
 #EXTINF:-1 group-title="央视卫视",湖南卫视
 http://38.75.136.137:98/gslb/dsdqbv/hnwshd.m3u8?auth=test20251009
 #EXTINF:-1 group-title="央视卫视",湖南卫视
@@ -1116,11 +1132,13 @@ http://198.204.228.26/live/fyzq.m3u8
 #EXTINF:-1 group-title="央视付费",风云足球
 http://173.208.212.130:8181/720p/fyzq.m3u8
 #EXTINF:-1 group-title="央视付费",风云足球
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyzq
-#EXTINF:-1 group-title="央视付费",风云足球
 http://dassby.qqff.top:99/live/风云足球/index.m3u8
 #EXTINF:-1 group-title="央视付费",风云足球
+https://epg.pw/stream/6d7bf281e3d739806a73f5373acaa6e01988ec9739f5ac1355ce54b47a928472.m3u8
+#EXTINF:-1 group-title="央视付费",风云足球
 http://38.75.136.137:98/gslb/dsdqbv/fyzq.m3u8?auth=test20251009
+#EXTINF:-1 group-title="央视付费",风云足球
+https://epg.pw/stream/ac8062ec9484078061d3bef507c15a423ac57ae4144e3fcc4b0a198dd420f911.m3u8
 #EXTINF:-1 group-title="央视付费",风云足球
 http://204.12.221.218:8181/3m1080p/fyzq.m3u8
 #EXTINF:-1 group-title="央视付费",风云足球
@@ -1167,6 +1185,8 @@ http://198.204.228.26/live/ystq.m3u8
 http://173.208.212.130:8181/720p/ystq.m3u8
 #EXTINF:-1 group-title="央视付费",央视台球
 http://dassby.qqff.top:99/live/央视台球/index.m3u8
+#EXTINF:-1 group-title="央视付费",央视台球
+https://epg.pw/stream/25677ac2e8c1f7c3dd6359c43eb5f0f54efb3f5c11f9dda18d01b3e0308ed017.m3u8
 #EXTINF:-1 group-title="央视付费",央视台球
 https://epg.pw/stream/ca9c1cd4b97fb824cedd7fedfd0c7a950afdd7f00751cfbb7c2d89831d7746a5.m3u8
 #EXTINF:-1 group-title="央视付费",央视台球
@@ -1272,6 +1292,8 @@ http://173.208.212.130:8181/720p/sjdl.m3u8
 #EXTINF:-1 group-title="央视付费",世界地理
 http://dassby.qqff.top:99/live/世界地理/index.m3u8
 #EXTINF:-1 group-title="央视付费",世界地理
+https://epg.pw/stream/a21d3b2c0fb8bedc944540de165684096fba12a38f2320b2432ff9db7a01dd03.m3u8
+#EXTINF:-1 group-title="央视付费",世界地理
 http://sagrad.org:8181/3m1080p/sjdl.m3u8
 #EXTINF:-1 group-title="央视付费",世界地理
 http://173.208.212.130:8181/1080p/sjdl.m3u8
@@ -1319,6 +1341,8 @@ http://192.151.150.154/live/wsjk.m3u8
 http://198.204.228.26/live/wsjk.m3u8
 #EXTINF:-1 group-title="央视付费",卫生健康
 http://173.208.212.130:8181/720p/wsjk.m3u8
+#EXTINF:-1 group-title="央视付费",卫生健康
+https://epg.pw/stream/fc90a505bbcefc5a9c91e5dc5e12f5b0d6f76ac5f86b55a33ee724051af2d385.m3u8
 #EXTINF:-1 group-title="央视付费",卫生健康
 http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub
 #EXTINF:-1 group-title="央视付费",卫生健康
@@ -1592,8 +1616,6 @@ http://cdn6.123.rr.kg/163189/wxxw
 #EXTINF:-1 group-title="香港频道",无线新闻台
 http://cdn6.123.rr.kg/163189/wxxwt
 #EXTINF:-1 group-title="香港频道",无线新闻台
-http://php.jdshipin.com/TVOD/iptv.php?id=wxxw
-#EXTINF:-1 group-title="香港频道",无线新闻台
 http://php.jdshipin.com/TVOD/iptv.php?id=wxxwt
 #EXTINF:-1 group-title="香港频道",TVB Plus
 https://vdm6-hw.nbgdsygs.com/live/h6-2.flv
@@ -1634,11 +1656,15 @@ https://cc.123.rr.kg/163189/fhzw
 #EXTINF:-1 group-title="香港频道",凤凰卫视
 https://cdn6.cc.cd/163189/fhzw
 #EXTINF:-1 group-title="香港频道",凤凰卫视
+http://bobohome.ignorelist.com:20247/fengshows?id=2
+#EXTINF:-1 group-title="香港频道",凤凰卫视
 http://ccav.zone.id/php/fh.php?id=2
 #EXTINF:-1 group-title="香港频道",凤凰卫视
 https://hrtv.118138.xyz/hr/5Yek5Yew5Lit5paH.m3u8
 #EXTINF:-1 group-title="香港频道",凤凰卫视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476959.m3u8
+#EXTINF:-1 group-title="香港频道",凤凰卫视
+http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
 #EXTINF:-1 group-title="香港频道",凤凰卫视
 http://cc.123.rr.kg/163189/fhzw
 #EXTINF:-1 group-title="香港频道",凤凰卫视
@@ -1712,9 +1738,9 @@ https://2.fast.hidns.vip/163189/gdzj
 #EXTINF:-1 group-title="广东深圳",珠江频道
 http://173.208.234.146/live/gdzj.m3u8
 #EXTINF:-1 group-title="广东深圳",珠江频道
-http://8.138.7.223/tv/gdzj.m3u8
+http://173.208.234.146/live/gdzjitv.m3u8
 #EXTINF:-1 group-title="广东深圳",珠江频道
-http://tv1288.xyz/douyin.php?type=rid&rid=gdtvzjpd
+http://8.138.7.223/tv/gdzj.m3u8
 #EXTINF:-1 group-title="广东深圳",珠江频道
 http://xch819.cn:7788/639731952
 #EXTINF:-1 group-title="广东深圳",珠江频道
@@ -1731,6 +1757,8 @@ http://107.150.60.122/live/gdzj.m3u8
 http://192.151.150.154/live/gdzja.m3u8
 #EXTINF:-1 group-title="广东深圳",珠江频道
 http://192.151.150.154/live/gdzj.m3u8
+#EXTINF:-1 group-title="广东深圳",大湾区卫视
+http://173.208.234.146/live/nfwsitv.m3u8
 #EXTINF:-1 group-title="广东深圳",大湾区卫视
 http://8.138.7.223/tv/dwq.m3u8
 #EXTINF:-1 group-title="广东深圳",大湾区卫视
@@ -1774,6 +1802,8 @@ http://198.204.228.26/live/gdxw.m3u8
 #EXTINF:-1 group-title="广东深圳",广东新闻频道
 http://198.204.228.26/live/gdxwa.m3u8
 #EXTINF:-1 group-title="广东深圳",广东新闻频道
+http://116.77.33.98:44330/tsfile/live/1006_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="广东深圳",广东新闻频道
 https://satellitepull.cnr.cn/live/wxgdxwgb/playlist.m3u8
 #EXTINF:-1 group-title="广东深圳",广东新闻频道
 http://38.75.136.137:98/gslb/dsdqbv/gdxw.m3u8?auth=test20251009
@@ -1785,12 +1815,8 @@ http://74.91.26.218:82/live/gdxw.m3u8
 http://173.208.212.130:8181/1080p/gdxw.m3u8
 #EXTINF:-1 group-title="广东深圳",广东新闻频道
 http://204.12.221.218:8181/3m1080p/gdxw.m3u8
-#EXTINF:-1 group-title="广东深圳",广东新闻频道
-http://kkk.888.3116598.xyz/api.php?n=liujiahui&id=kCe2IB&tk=bknhp6JvJlqE
 #EXTINF:-1 group-title="广东深圳",广东民生频道
 http://173.208.234.146/live/gdgg.m3u8
-#EXTINF:-1 group-title="广东深圳",广东民生频道
-http://tv1288.xyz/douyin.php?type=rid&rid=gdtvdvxc
 #EXTINF:-1 group-title="广东深圳",广东民生频道
 http://38.75.136.137:98/gslb/dsdqpub/gdgg.m3u8?auth=testpub
 #EXTINF:-1 group-title="广东深圳",广东民生频道
@@ -1834,9 +1860,9 @@ http://192.151.150.154/live/gdty.m3u8
 #EXTINF:-1 group-title="广东深圳",广东体育频道
 http://198.204.228.26/live/gdty.m3u8
 #EXTINF:-1 group-title="广东深圳",广东体育频道
-http://cdn5.163189.xyz/163189/gdty
-#EXTINF:-1 group-title="广东深圳",广东体育频道
 http://cdn2.163189.xyz/live/gdty/stream.m3u8
+#EXTINF:-1 group-title="广东深圳",广东体育频道
+http://cdn5.163189.xyz/163189/gdty
 #EXTINF:-1 group-title="广东深圳",广东体育频道
 http://r.jdshipin.com/LiYdg
 #EXTINF:-1 group-title="广东深圳",广东体育频道
@@ -1845,6 +1871,8 @@ http://php.jdshipin.com/PLTV/iptv.php?id=gdty
 http://php.jdshipin.com/TVOD/iptv.php?id=gdty
 #EXTINF:-1 group-title="广东深圳",广东体育频道
 http://167.88.62.43:64013/0.ts
+#EXTINF:-1 group-title="广东深圳",广东体育频道
+https://epg.pw/stream/7b470f9fc5c305db0c8622117b7b25ca00eb35ba3e93e865cf0ff9df5c736681.m3u8
 #EXTINF:-1 group-title="广东深圳",广东体育频道
 http://204.12.221.218:8181/3m1080p/gdty.m3u8
 #EXTINF:-1 group-title="广东深圳",广东体育频道
@@ -2080,8 +2108,6 @@ http://183.11.239.36:808/hls/140/index.m3u8
 #EXTINF:-1 group-title="广东深圳",深圳都市频道
 http://120.237.39.10:9901/tsfile/live/1042_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 group-title="广东深圳",深圳都市频道
-http://116.77.33.98:44330/tsfile/live/0019_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="广东深圳",深圳都市频道
 http://206.187.210.30/sf/yt.php?l=1&type=play&id=gdszds
 #EXTINF:-1 group-title="广东深圳",深圳都市频道
 http://xhyx.gz.cn:1698/hls/69/index.m3u8
@@ -2091,8 +2117,6 @@ http://121.199.48.54/live1/jsbv2b.m3u8?id=gdszds&usign=DVkpErjiqrvdBiW8-R4r0w
 http://121.199.48.54/live1/jsbv1.m3u8?id=gdszds&usign=DVkpErjiqrvdBiW8-R4r0w
 #EXTINF:-1 group-title="广东深圳",深圳电视剧频道
 http://183.11.239.36:808/hls/141/index.m3u8
-#EXTINF:-1 group-title="广东深圳",深圳电视剧频道
-http://116.77.33.98:44330/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="广东深圳",深圳电视剧频道
 http://xhyx.gz.cn:1698/hls/68/index.m3u8
 #EXTINF:-1 group-title="广东深圳",深圳电视剧频道
@@ -2113,8 +2137,6 @@ http://183.11.239.36:808/hls/157/index.m3u8
 http://121.199.48.54/live1/jsbv2b.m3u8?id=gdszse&usign=4BWxuh9_gg-smcul3IYEag
 #EXTINF:-1 group-title="广东深圳",深圳少儿频道
 http://121.199.48.54/live1/jsbv1.m3u8?id=gdszse&usign=4BWxuh9_gg-smcul3IYEag
-#EXTINF:-1 group-title="广东深圳",深圳少儿频道
-http://116.77.33.98:44330/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="广东深圳",深圳少儿频道
 http://107.150.60.122/live/gdszse.m3u8
 #EXTINF:-1 group-title="广东深圳",深圳少儿频道
@@ -2270,6 +2292,8 @@ http://121.199.48.54/live1/jsbv1.m3u8?id=fztd&usign=4BWxuh9_gg-smcul3IYEag
 #EXTINF:-1 group-title="上海频道",法治天地
 http://121.199.48.54/live1/jsbv2b.m3u8?id=fztd&usign=4BWxuh9_gg-smcul3IYEag
 #EXTINF:-1 group-title="上海频道",法治天地
+http://204315.xyz:20204/rtp/233.18.204.49:5140
+#EXTINF:-1 group-title="上海频道",法治天地
 http://8.138.7.223/tv/migu.php?id=fztd
 #EXTINF:-1 group-title="上海频道",法治天地
 http://121.199.48.54/live1/jsbv2b.m3u8?id=fztd&usign=DVkpErjiqrvdBiW8-R4r0w
@@ -2340,8 +2364,6 @@ http://121.199.48.54/live1/jsbv1.m3u8?id=dmxchd&usign=DVkpErjiqrvdBiW8-R4r0w
 #EXTINF:-1 group-title="上海频道",都市剧场
 http://38.75.136.137:98/gslb/dsdqpub/dsjchd.m3u8?auth=testpub
 #EXTINF:-1 group-title="上海频道",都市剧场
-https://satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8
-#EXTINF:-1 group-title="上海频道",都市剧场
 http://38.75.136.137:98/gslb/dsdqbv/dsjchd.m3u8?auth=test20251009
 #EXTINF:-1 group-title="上海频道",都市剧场
 http://173.208.212.130:8181/1080p/dsjchd.m3u8
@@ -2359,6 +2381,8 @@ http://121.199.48.54/live1/jsbv2b.m3u8?id=dsjchd&usign=4BWxuh9_gg-smcul3IYEag
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dsjchd
 #EXTINF:-1 group-title="上海频道",都市剧场
 http://121.199.48.54/live1/jsbv1.m3u8?id=dsjchd&usign=4BWxuh9_gg-smcul3IYEag
+#EXTINF:-1 group-title="上海频道",都市剧场
+https://satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8
 #EXTINF:-1 group-title="上海频道",都市剧场
 http://107.150.60.122/live/dsjchd.m3u8
 #EXTINF:-1 group-title="上海频道",都市剧场
@@ -2440,13 +2464,13 @@ https://my9.ltd/tv/migu/?pid=923287154
 #EXTINF:-1 group-title="教育频道",CETV1
 http://by4.nty.tv189.cn/live/tm-yszgjy1-4000k.m3u8
 #EXTINF:-1 group-title="教育频道",CETV1
-http://198.204.228.26/live/cetv1hd.m3u8
+http://38.75.136.137:98/gslb/dsdqpub/cetv1hd.m3u8?auth=testpub
 #EXTINF:-1 group-title="教育频道",CETV1
 https://h5cul1yar48um3t.wcetv.com/hls/wcetv318.m3u8
 #EXTINF:-1 group-title="教育频道",CETV1
-http://38.75.136.137:98/gslb/dsdqpub/cetv1hd.m3u8?auth=testpub
-#EXTINF:-1 group-title="教育频道",CETV1
 http://38.75.136.137:98/gslb/dsdqbv/cetv1hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="教育频道",CETV1
+http://198.204.228.26/live/cetv1hd.m3u8
 #EXTINF:-1 group-title="教育频道",CETV1
 http://173.208.212.130:8181/720p/cetv4.m3u8
 #EXTINF:-1 group-title="教育频道",CETV2空中课堂
@@ -2468,15 +2492,13 @@ http://110.40.170.5:8890/diai/live_iptv.php?id=42&token=sfjfd78tfk
 #EXTINF:-1 group-title="教育频道",CETV2空中课堂
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=wXsslc&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="教育频道",CETV3
-http://198.204.228.26/live/cetv3.m3u8
+http://107.150.60.122/live/cetv3.m3u8
 #EXTINF:-1 group-title="教育频道",CETV3
 http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 #EXTINF:-1 group-title="教育频道",CETV3
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=s067jF&tk=FgM0vQMejxvG
 #EXTINF:-1 group-title="教育频道",CETV3
-http://107.150.60.122/live/cetv3.m3u8
-#EXTINF:-1 group-title="教育频道",CETV3
-http://183.222.15.202:4321/rtp/239.11.0.247:5140
+http://198.204.228.26/live/cetv3.m3u8
 #EXTINF:-1 group-title="教育频道",CETV4职业教育
 http://xch819.cn:7788/923287339
 #EXTINF:-1 group-title="教育频道",CETV4职业教育
@@ -2610,13 +2632,15 @@ http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsjy&usign=4BWxuh9_gg-smcul3IYEag
 #EXTINF:-1 group-title="教育频道",江苏教育
 http://8.138.7.223/tv/dl/jstv.php?id=jsjy
 #EXTINF:-1 group-title="教育频道",浙江教科影视
+http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
+#EXTINF:-1 group-title="教育频道",浙江教科影视
+http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8
+#EXTINF:-1 group-title="教育频道",浙江教科影视
 https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 #EXTINF:-1 group-title="教育频道",浙江教科影视
 http://ali-xwl.cztv.com/live/channel041080Plxw.m3u8
 #EXTINF:-1 group-title="教育频道",浙江教科影视
 http://ali-xwl.cztv.com/live/channel04720Plxw.m3u8
-#EXTINF:-1 group-title="教育频道",浙江教科影视
-http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 #EXTINF:-1 group-title="教育频道",浙江教科影视
 https://ali-m-l.cztv.com/channels/lantian/channel005/1080p.m3u8?
 #EXTINF:-1 group-title="教育频道",浙江教科影视
@@ -2627,8 +2651,6 @@ http://api3.52tb.xyz/info?id=432&token=20230226bgyszp
 http://8.138.7.223/so/tool/live/20261205082215_00023.m3u8
 #EXTINF:-1 group-title="教育频道",浙江教科影视
 https://ali-xwl.cztv.com/live/channel041080Pnew.m3u8
-#EXTINF:-1 group-title="教育频道",浙江教科影视
-http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8
 #EXTINF:-1 group-title="教育频道",浙江教科影视
 https://ali-xwl.cztv.com/live/channel041080Plxw.m3u8
 #EXTINF:-1 group-title="教育频道",浙江教科影视
@@ -2899,6 +2921,8 @@ http://112.99.193.34:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
 http://ls.qingting.fm/live/4972/64k.m3u8
 #EXTINF:-1 group-title="少儿动画",海南少儿
 http://121.199.48.54/live1/hitv.m3u8?id=hiqs&usign=4BWxuh9_gg-smcul3IYEag
+#EXTINF:-1 group-title="少儿动画",海南少儿
+http://vapi.91kds.cc/live1/hitv.m3u8?id=hiqs&apiKey=2079b631b519ec17da0bc09844eb8419
 #EXTINF:-1 group-title="少儿动画",海南少儿
 http://121.199.48.54/live1/hitv.m3u8?id=hiqs&usign=DVkpErjiqrvdBiW8-R4r0w
 #EXTINF:-1 group-title="少儿动画",甘肃少儿
